@@ -1,0 +1,8 @@
+{
+  "name": "roblox-shorts",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
